@@ -1,8 +1,5 @@
-profile-title: Ws Vpn  Sponser
-profile-update-interval: 2
-providerid: github.com/Protime1
-hide-settings: 1
-
-
-
 vless://К сложалению подписка не работает
+vless://Можещь не ждать обновления
+vless://Скорее всего уже не будет 
+vless://Подписку я удалю через 2-3дня
+vless://Спасибо(Бывший администратор Pkc)
